@@ -1,0 +1,38 @@
+[
+    {
+        "name": "Ali",
+        "phone": "03133450940",
+        "email": "farazulzaman22@gmail.com",
+        "category": "Friend"
+    },
+    {
+        "name": "M.khan",
+        "phone": "03006208999",
+        "email": "mkjumani@gmail.com",
+        "category": "Family"
+    },
+    {
+        "name": "Rehan Jumani",
+        "phone": "03399093030",
+        "email": "jumanirehman@gmail.com",
+        "category": "Family"
+    },
+    {
+        "name": "Baba Saen",
+        "phone": "03333303604",
+        "email": "jumanizulfiqar@gmail.com",
+        "category": "Family"
+    },
+    {
+        "name": "Abu Bakr Ghumro",
+        "phone": "03173290835",
+        "email": "abubakr12@gmail.com",
+        "category": "Friend"
+    },
+    {
+        "name": "Quest Uni",
+        "phone": "03393099300",
+        "email": "farazali@quest.edu",
+        "category": "Work"
+    }
+]

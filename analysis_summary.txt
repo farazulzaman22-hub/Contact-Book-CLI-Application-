@@ -1,0 +1,30 @@
+===== BOOK SCRAPER - ANALYSIS SUMMARY =====
+
+Total books scraped: 1000
+Total time taken: 47.71 seconds
+
+Average price: £35.07
+Price range: £10.00 - £59.99
+
+Rating distribution:
+  One star(s): 226
+  Two star(s): 196
+  Three star(s): 203
+  Four star(s): 179
+  Five star(s): 196
+
+Most common rating: One star(s)
+
+Top 5 Cheapest Books:
+  £10.00 - An Abundance of Katherines
+  £10.01 - The Origin of Species
+  £10.02 - The Tipping Point: How Little Things Can Make a Big Difference
+  £10.16 - Patience
+  £10.23 - Greek Mythic History
+
+Top 5 Most Expensive Books:
+  £59.90 - The Diary of a Young Girl
+  £59.92 - The Barefoot Contessa Cookbook
+  £59.95 - Civilization and Its Discontents
+  £59.98 - Last One Home (New Beginnings #1)
+  £59.99 - The Perfect Play (Play by Play #1)
